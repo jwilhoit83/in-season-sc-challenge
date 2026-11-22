@@ -1,4 +1,4 @@
-const currentChamp = "minnesota";
+const currentChamp = "vancouver";
 
 let currentChallenger = "";
 let nextHome = "";
@@ -113,7 +113,7 @@ const teamPoints = [
   { tampa: "0" },
   { toronto: "0" },
   { utah: "0" },
-  { vancouver: "0" },
+  { vancouver: "1" },
   { washington: "0" },
   { winnipeg: "0" },
 ];
