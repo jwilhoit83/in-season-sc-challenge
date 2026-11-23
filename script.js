@@ -1,4 +1,4 @@
-const currentChamp = "vancouver";
+const currentChamp = "chicago";
 
 let currentChallenger = "";
 let nextHome = "";
@@ -89,7 +89,7 @@ const teamPoints = [
   { buffalo: "1" },
   { calgary: "1" },
   { carolina: "0" },
-  { chicago: "2" },
+  { chicago: "3" },
   { colorado: "3"   },
   { columbus: "2" },
   { dallas: "6" },
