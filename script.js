@@ -89,7 +89,7 @@ const teamPoints = [
   { buffalo: "1" },
   { calgary: "1" },
   { carolina: "0" },
-  { chicago: "3" },
+  { chicago: "4" },
   { colorado: "3"   },
   { columbus: "2" },
   { dallas: "6" },
