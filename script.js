@@ -1,4 +1,4 @@
-const currentChamp = "chicago";
+const currentChamp = "nashville";
 
 let currentChallenger = "";
 let nextHome = "";
@@ -100,7 +100,7 @@ const teamPoints = [
   { "los-angeles": "0" },
   { minnesota: "1" },
   { montreal: "0" },
-  { nashville: "1" },
+  { nashville: "2" },
   { "new-jersey": "1" },
   { "ny-islanders": "0" },
   { "ny-rangers": "0" },
