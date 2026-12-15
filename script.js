@@ -99,7 +99,7 @@ const teamPoints = [
   { vegas: "2" },
   { "los-angeles": "0" },
   { minnesota: "1" },
-  { montreal: "1" },
+  { montreal: "2" },
   { nashville: "2" },
   { "new-jersey": "1" },
   { "ny-islanders": "0" },
