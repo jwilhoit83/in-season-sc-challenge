@@ -1,4 +1,4 @@
-const currentChamp = "montreal";
+const currentChamp = "buffalo";
 
 let currentChallenger = "";
 let nextHome = "";
@@ -86,7 +86,7 @@ fetch("26-27-schedule.json")
 const teamPoints = [
   { anaheim: "0" },
   { boston: "0" },
-  { buffalo: "1" },
+  { buffalo: "2" },
   { calgary: "1" },
   { carolina: "0" },
   { chicago: "7" },
