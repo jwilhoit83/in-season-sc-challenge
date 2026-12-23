@@ -86,7 +86,7 @@ fetch("26-27-schedule.json")
 const teamPoints = [
   { anaheim: "0" },
   { boston: "0" },
-  { buffalo: "3" },
+  { buffalo: "4" },
   { calgary: "1" },
   { carolina: "0" },
   { chicago: "7" },
